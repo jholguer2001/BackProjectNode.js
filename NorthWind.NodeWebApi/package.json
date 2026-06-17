@@ -1,0 +1,33 @@
+{
+  "name": "northwind-node-webapi",
+  "version": "1.0.0",
+  "description": "Node.js Express + TypeScript backend for Northwind project",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "rimraf dist && tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "msnodesqlv8": "^4.2.1",
+    "mssql": "^10.0.2",
+    "stripe": "^14.22.0",
+    "zod": "^3.22.4",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/mssql": "^9.1.5",
+    "@types/multer": "^1.4.11",
+    "@types/node": "^20.11.24",
+    "rimraf": "^5.0.5",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}

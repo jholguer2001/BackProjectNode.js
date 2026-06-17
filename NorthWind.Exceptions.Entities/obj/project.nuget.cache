@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "l9gkR/ZBs58=",
+  "success": true,
+  "projectFilePath": "C:\\ProyectoMovil\\ProyectoFinal\\NorthWind-main\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrador\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.6\\microsoft.extensions.dependencyinjection.abstractions.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
